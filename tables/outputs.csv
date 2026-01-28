@@ -1,0 +1,25 @@
+id,name,description,is_layer
+poll_sufficiency,Pollination Sufficiency,Index of pollinator availability relative to crop needs.,TRUE
+pop_fed,Population to be Fed,Number of people fed by pollinated crop production.,FALSE
+farming_livelihoods,Farming Livelihoods,Agricultural jobs dependent on pollination services.,FALSE
+farmer_income,Farmer Income,Economic value to farmers from pollinated crops.,FALSE
+apple_prod,Apple - Production,Apple yield from pollinated production.,FALSE
+blueberry_prod,Blueberry - Production,Blueberry yield from pollinated production.,FALSE
+TKTK1,Cherry - Production,TKTK,FALSE
+TKTK2,Apple - Nutrients,TKTK,FALSE
+TKTK3,Blueberry - Nutrients,TKTK,FALSE
+TKTK4,Cherry - Nutrients,TKTK,FALSE
+TKTK5,Runoff Retention,TKTK,FALSE
+TKTK6,Runoff Potential,TKTK,FALSE
+TKTK7,People in Flood Areas,TKTK,FALSE
+TKTK8,Infrastructure in Flood Areas,TKTK,FALSE
+TKTK9,Realized Flood Benefit Index,TKTK,FALSE
+TKTK10,Avoided N Export,TKTK,FALSE
+TKTK11,Avoided P Export,TKTK,FALSE
+TKTK12,N Export,TKTK,FALSE
+TKTK13,P Export,TKTK,FALSE
+TKTK14,Water Quality (N),TKTK,FALSE
+TKTK15,Water Quality (P),TKTK,FALSE
+TKTK16,Population Downstream,TKTK,FALSE
+TKTK17,Avoided Export (realized),TKTK,FALSE
+TKTK18,Water Quality (realized),TKTK,FALSE

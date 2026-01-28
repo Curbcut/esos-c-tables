@@ -1,0 +1,17 @@
+id,name,category,is_layer
+lulc,Land Use,human,TRUE
+TKTK1,Level of Crop Pollination-Dependency,human,FALSE
+TKTK2,Crop Yield (tons/area),human,FALSE
+TKTK3,N & P Load,human,FALSE
+TKTK4,Aboveground Biomass,human,FALSE
+TKTK5,Belowground Biomass,human,FALSE
+TKTK6,Soil Carbon Stock,human,FALSE
+TKTK7,Impervious Surface,human,FALSE
+TKTK8,Population Density,human,FALSE
+TKTK9,Cropland and Built-up,human,FALSE
+TKTK10,Road Density,human,FALSE
+TKTK11,Rainfall,biophysical,FALSE
+TKTK12,Topography,biophysical,FALSE
+TKTK13,Hydrologic Soil Groups,biophysical,FALSE
+TKTK14,Watershed Boundaries,biophysical,FALSE
+TKTK15,Soil Type,biophysical,FALSE

@@ -1,0 +1,4 @@
+from_es_id,to_es_id,explanation
+crop_pollination,TKTK2,Water volume directly affects flood regulation capacity.
+TKTK2,TKTK3,Water quality affects recreational value of water bodies.
+TKTK3,TKTK4,TKTK

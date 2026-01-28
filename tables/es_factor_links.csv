@@ -1,0 +1,17 @@
+es_id,factor_id,link_type,source_url
+crop_pollination,lulc,model_input,https://www.agr.gc.ca/atlas/aci
+crop_pollination,TKTK1,model_input,NA
+crop_pollination,TKTK2,model_input,NA
+crop_pollination,TKTK3,model_input,NA
+crop_pollination,TKTK4,related,NA
+crop_pollination,TKTK5,related,NA
+TKTK1,TKTK6,model_input,NA
+TKTK1,TKTK7,model_input,NA
+TKTK1,TKTK8,model_input,NA
+TKTK1,TKTK9,model_input,NA
+TKTK1,TKTK10,related,NA
+TKTK1,TKTK11,related,NA
+TKTK2,TKTK12,model_input,NA
+TKTK2,TKTK13,model_input,NA
+TKTK2,TKTK14,related,NA
+TKTK2,TKTK15,related,NA
